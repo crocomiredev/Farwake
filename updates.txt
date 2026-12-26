@@ -1,0 +1,16 @@
+farwake-updates 1
+# Written by the publishing tool; the launcher reads it. The changelog for people is claude.md.
+
+update 1
+date 2026-12-26
+download 416879998
+manifest https://github.com/crocomiredev/Farwake/releases/download/update-1/farwake-1.manifest
+sha256 626169560c643bfd236101ca474ca98744188bc985852bc0c8274e5f7ed5292b
+- First numbered update. The title screen and the launcher show which update you have.
+- New launcher: it looks for updates, downloads only what changed, repairs damaged files, and can install the whole game by itself.
+- All games in the cities and stations work again and play better: shooting gallery, arcade cabinets, dance floor, pod race, rides and casino tables.
+- Arcade cabinets play a demo of their game while nobody is using them.
+- The casino tables and the wheels now have numbers on them.
+- The merry-go-round turns the right way.
+- Maps mark where you are, and have buttons for "My position" and "Whole map".
+- If two players have different versions, joining now tells you to update.
