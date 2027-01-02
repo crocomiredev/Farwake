@@ -1,6 +1,27 @@
 farwake-updates 1
 # Written by the publishing tool; the launcher reads it. The changelog for people is claude.md.
 
+update 3
+date 2027-01-02
+download 161993626
+manifest https://github.com/crocomiredev/Farwake/releases/download/update-3/farwake-3.manifest
+sha256 bbc9580a04c9d773eaf423724936f1e1d7b5b633eb9b07a20e4e1238dec88f17
+- Races in all six systems. Sign up at the race desk of a station, pay the fee, hire a launched fighter or bring your own, and fly three laps against seven rivals for prize money. Rookie, Pro and Elite cups, heat-managed boost, commentary, music, and a league table.
+- A feeder lane brings you to the race track and back. The track holds a mass lock: after a race, leave the track before you can call the lane home.
+- Five new fighters, each with its own trick: Lance, Kite, Mastiff, Wisp and Harrow.
+- Mining overhaul: a survey pulse marks what is worth it, seams to follow, deep cores to blast with the right charges, gas bursts, collector drones, claim jumpers, rare finds and a mining desk at outfitters. Veins on planets too.
+- The drills on the Delver really drill. Press the nose against a seam and hold the trigger; they spin up, throw sparks, run hot and can jam.
+- Thirteen new kinds of contracts: tow a wreck, defuse mines, fight fires, test a prototype, run a gauntlet, chase a courier, smuggle, repossess a ship, clear an infestation, shadow someone, photograph sights, launch storm probes and rescue people from a storm.
+- The Pit: an arena where you fight waves, scrap bouts and hoop runs in a ship for prizes.
+- Treasure charts: buy one from a dealer, solve the riddle, and find the cache.
+- Star herds: huge living creatures that drift through some systems. Keep your distance, or listen to them.
+- Cargo is real now. Crates, racks, drums and crystals of the goods you carry fill the hold as you load, and containers hang on the outside of the Packmule, Delver and Drover.
+- Land facing either way on a pad. Your ship stays where you put it down, and the pad only takes hold in the last metre.
+- The maps have a checklist of services and amenities: tick what you need, and the stations and cities that have all of it light up.
+- Planet rings are smooth up close, without the blocky pattern.
+- Friends see the same mined rocks as you do.
+- Fixed: the pod race track, glowing signs and some screens could be missing in the downloaded game.
+
 update 2
 date 2027-01-01
 download 203737437
